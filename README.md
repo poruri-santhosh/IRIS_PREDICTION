@@ -79,7 +79,7 @@ Model evaluation techniques
 Prediction using ML models
 
 👨‍🎓 Author
-Your Name
+PORURI SANTHOSH
 B.Tech – Artificial Intelligence & Machine Learning
 
 ✅ Future Improvements
